@@ -24,4 +24,14 @@ class FizzBuzzTest {
         assertEquals("7", FizzBuzz.convert(7));
         assertEquals("98", FizzBuzz.convert(98));
     }
+
+    @Test
+    void shouldReturnFizzBuzzWhenMultipleOfThreeAndFive() {
+        assertEquals("FizzBuzz", FizzBuzz.convert(15));
+        assertEquals("FizzBuzz", FizzBuzz.convert(30));
+        assertEquals("FizzBuzz", FizzBuzz.convert(45));
+        assertEquals("FizzBuzz", FizzBuzz.convert(60));
+        assertEquals("FizzBuzz", FizzBuzz.convert(75));
+        assertEquals("FizzBuzz", FizzBuzz.convert(90));
+    }
 }
