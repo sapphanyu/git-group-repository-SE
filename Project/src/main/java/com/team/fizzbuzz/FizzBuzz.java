@@ -6,6 +6,6 @@ public class FizzBuzz {
         if (number % 5 == 0) {
             return "Buzz";
         }
-        return "";
+        return String.valueOf(number);
     }
 }
