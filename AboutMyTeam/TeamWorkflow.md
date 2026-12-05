@@ -13,7 +13,7 @@
 
 | ลำดับ | ชื่อ–นามสกุล | รหัสนักศึกษา | Branch | หน้าที่รับผิดชอบ |
 | :---: | :--- | :---: | :--- | :--- |
-| 1 | อรปรีญา แซ่โซ้ง | 673380070-3 | `Onpreeya_0703` | เงื่อนไข **Fizz** (ผลคูณของ 3) + Unit Test |
+| 1 | อรปรีญา แซ่โซ้ง | 673380070-3 | `onpriya_0703` | เงื่อนไข **Fizz** (ผลคูณของ 3) + Unit Test |
 | 2 | สัพพัญญู คำตุ้ม | 673380066-4 | `Sapphanyu_0664` | เงื่อนไข **Buzz** (ผลคูณของ 5) + Unit Test |
 | 3 | วัชรวิศว์ น้อยเมล์ | 673380059-1 | `Watcharawit_0591` | เงื่อนไข **FizzBuzz** (ผลคูณของ 3 และ 5) + แสดงผล 1–100 + Unit Test |
 
@@ -30,7 +30,7 @@
 - **คลาสทดสอบ:** `Project/src/test/java/com/team/fizzbuzz/FizzBuzzTest.java`
 
 ### ข้อตกลงการเขียน Unit Test (ป้องกัน Test ขัดกันตอน Merge)
-- **Fizz (`Onpreeya_0703`):** ทดสอบผลคูณของ 3 ที่ไม่หาร 5 ลงตัว (เช่น `3, 6, 9, 12, 99`)
+- **Fizz (`onpriya_0703`):** ทดสอบผลคูณของ 3 ที่ไม่หาร 5 ลงตัว (เช่น `3, 6, 9, 12, 99`)
 - **Buzz (`Sapphanyu_0664`):** ทดสอบผลคูณของ 5 ที่ไม่หาร 3 ลงตัว (เช่น `5, 10, 20, 25, 50, 100`) และตัวเลขทั่วไป (เช่น `1, 2, 4, 7, 98`)
 - **FizzBuzz (`Watcharawit_0591`):** ทดสอบผลคูณของทั้ง 3 และ 5 (เช่น `15, 30, 45, 60, 75, 90`) และการแสดงผลครบช่วง 1–100
 
@@ -40,7 +40,7 @@
 
 ```mermaid
 flowchart LR
-    M1["main (Setup & Plan)"] --> B1["Onpreeya_0703 (Fizz)"]
+    M1["main (Setup & Plan)"] --> B1["onpriya_0703 (Fizz)"]
     M1 --> B2["Sapphanyu_0664 (Buzz)"]
     M1 --> B3["Watcharawit_0591 (FizzBuzz)"]
     B1 --> T1["TDD: Red → Green → Refactor"]
@@ -60,7 +60,7 @@ flowchart LR
    - **Green:** เขียนโค้ดใน `FizzBuzz.java` ให้ผ่าน Test → รัน `mvn test` ให้ Pass
    - **Refactor:** ปรับโค้ดให้สะอาดแล้วรัน `mvn test` ซ้ำให้ Pass → `git commit`
 4. **การ Merge เข้า `main` และแก้ Conflict:**
-   - ลำดับการ Merge แนะนำ: `Onpreeya_0703` (Fizz) → `Sapphanyu_0664` (Buzz) → `Watcharawit_0591` (FizzBuzz & 1–100)
+   - ลำดับการ Merge แนะนำ: `onpriya_0703` (Fizz) → `Sapphanyu_0664` (Buzz) → `Watcharawit_0591` (FizzBuzz & 1–100)
    - เมื่อเกิด Merge Conflict ใน `FizzBuzz.java` ให้ทีมร่วมกันตรวจสอบลำดับเงื่อนไข โดยต้องเช็ก `number % 3 == 0 && number % 5 == 0` (**FizzBuzz**) ก่อนเสมอ ตามด้วย `Fizz`, `Buzz` และตัวเลขปกติ
    - หลังแก้ Conflict ต้องรัน `mvn test` ให้ผ่าน **ทุก Test Case ของทั้ง 3 คน** ก่อน `git push origin main`
 5. **จัดทำข้อมูลผู้เขียน (`About_Author.md`):** สมาชิกแต่ละคนสร้างไฟล์ `About_Author.md` บน Branch ของตนเอง โดยคัดลอกข้อมูลจาก `Startfile.txt` (กิจกรรม 3.1) แล้ว Commit และ Push ขึ้น Team repository
